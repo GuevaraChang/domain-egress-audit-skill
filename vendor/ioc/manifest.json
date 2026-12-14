@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:35:47+00:00",
+  "generated_at": "2026-12-14T17:28:32+00:00",
   "feeds": {
     "cn_phishshield": {
       "file": "phishshield_blacklist.js",
@@ -20,8 +20,8 @@
     },
     "cn_antiad": {
       "file": "anti_ad_domains.txt",
-      "sha256": "d8271267916e4729b106341d3b8d328d3e7cb8917528681b4ca986612b9ca878",
-      "entries": 108784,
+      "sha256": "d36781e4984c4a8d8019e512d465780d1736fdd9a9c3efda91f1a7121b820679",
+      "entries": 109502,
       "license": "仓库 MIT；聚合上游许可需要机构额外核实",
       "source_url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt",
       "project_url": "https://github.com/privacy-protection-tools/anti-AD"
